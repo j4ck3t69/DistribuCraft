@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "distribucraft",
+	"version": "${version}",
+	"name": "DistribuCraft",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/distribucraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"j4ck3t.distribucraft.DistribuCraft"
+		],
+		"client": [
+			"j4ck3t.distribucraft.client.DistribuCraftClient"
+		]
+	},
+	"mixins": [
+		"distribucraft.mixins.json",
+		{
+			"config": "distribucraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
